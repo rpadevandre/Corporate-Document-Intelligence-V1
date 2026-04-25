@@ -1,0 +1,4 @@
+{"ts": "2026-04-25T08:30:20.707730+00:00", "event_type": "evaluate", "payload": {"index_dir": "data\\index", "qa_file": "data\\eval\\qa.sample.jsonl", "profile": null, "score_percent": 100.0, "total": 20}}
+{"ts": "2026-04-25T08:43:46.311132+00:00", "event_type": "ingest", "payload": {"input_dir": "data\\raw", "index_dir": "data\\index", "chunks_indexed": 4, "changed_files_detected": 4, "semantic_faiss": true}}
+{"ts": "2026-04-25T10:10:01.913724+00:00", "event_type": "evaluate", "payload": {"index_dir": "data\\index", "qa_file": "data\\eval\\qa.sample.jsonl", "profile": null, "score_percent": 100.0, "total": 20}}
+{"ts": "2026-04-25T21:35:10.145348+00:00", "event_type": "translate_docx", "payload": {"input": "data\\raw\\company_overview.txt", "output": "data\\output\\traduccion_test.docx", "source_lang": "espanol", "target_lang": "ingles", "pages_processed": 1, "provider": "adapter", "model": "gpt-4o-mini"}}

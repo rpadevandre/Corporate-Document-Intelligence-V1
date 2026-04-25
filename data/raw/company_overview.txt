@@ -1,0 +1,19 @@
+Servicio: Staff Augmentation TI
+
+Propuesta de valor:
+- Integrar talento tecnico pre-validado para acelerar entregas.
+- Reducir riesgo operativo con garantia de reemplazo.
+- Acompanamiento inicial para mejorar onboarding y productividad.
+
+Perfiles frecuentes:
+- Data Engineer
+- QA Engineer
+- Frontend Developer
+- Backend Developer
+- .NET Developer
+
+SLA orientativo:
+- Integracion inicial de talento en aproximadamente 14 dias.
+
+Objetivo:
+- Mejorar velocidad de delivery y continuidad del roadmap.

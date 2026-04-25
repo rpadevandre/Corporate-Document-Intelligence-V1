@@ -1,0 +1,20 @@
+{
+  "faq": [
+    {
+      "question": "Que garantia ofrecen?",
+      "answer": "Garantia de reemplazo en caso de desajuste del perfil."
+    },
+    {
+      "question": "En cuanto tiempo se integra un perfil?",
+      "answer": "La meta operativa es integrarlo en 14 dias aproximadamente."
+    },
+    {
+      "question": "Que beneficios tiene para sprints criticos?",
+      "answer": "Reduce cuellos de botella y acelera cumplimiento de fechas."
+    },
+    {
+      "question": "Como se mide exito?",
+      "answer": "Con velocidad de entrega, calidad tecnica y satisfaccion del cliente interno."
+    }
+  ]
+}

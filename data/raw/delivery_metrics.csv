@@ -1,0 +1,5 @@
+metric,description,target
+time_to_fill_days,Tiempo de cubrir vacante tecnica,<=14
+sprint_delivery_rate,Historias comprometidas entregadas por sprint,>=85%
+defect_leakage,Tasa de defectos en produccion,<3%
+stakeholder_satisfaction,Satisfaccion de cliente interno,>=90%
