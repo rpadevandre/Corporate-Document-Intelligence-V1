@@ -15,9 +15,18 @@ def _score(query_tokens: List[str], text: str) -> int:
 
 
 def retrieve(chunks: List[Chunk], question: str, top_k: int = 5) -> List[Chunk]:
-    q = _tokenize(question)
-    ranked = sorted(chunks, key=lambda c: _score(q, c.text), reverse=True)
-    return [c for c in ranked[:top_k] if c.text.strip()]
+    """Rank lexical matches, preserving document order for ties.
+
+    A zero-overlap result must not become a citation just to fill top_k.
+    This is a lexical filter, not a semantic relevance guarantee.
+    """
+    tokens = _tokenize(question)
+    if not tokens or top_k <= 0:
+        return []
+    scored = [(_score(tokens, chunk.text), chunk) for chunk in chunks]
+    matches = [(score, chunk) for score, chunk in scored if score > 0]
+    matches.sort(key=lambda pair: pair[0], reverse=True)
+    return [chunk for _, chunk in matches[:top_k]]
 
 
 def answer_from_chunks(question: str, selected: List[Chunk]) -> str:
